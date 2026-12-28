@@ -34,6 +34,7 @@ ctx.root.innerHTML = `<style>
 .m1 .dots button[aria-current=true]{border-color:var(--w-fg);transform:scale(1.18)}
 .m1 .dots .arr{color:inherit;width:44px;height:44px;border:1px solid color-mix(in srgb,currentColor 40%,transparent);font-size:22px}
 .m1 .mob{display:none}
+@media(min-width:901px) and (max-height:760px){.m1 .panel{top:calc(78px + var(--st));transform:none;padding:14px 16px}.m1 .panel h3{font-size:19px}.m1 .panel h4{margin:8px 0 4px}.m1 .seg button{min-height:32px;padding:5px 9px}.m1 .panel .btn{margin-top:10px;min-height:40px}}
 @media(max-width:900px){
  .m1 .hero{min-height:680px}
  .m1 nav.top .links,.m1 .panel{display:none}

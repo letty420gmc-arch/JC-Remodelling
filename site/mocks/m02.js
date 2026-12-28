@@ -29,6 +29,8 @@ ctx.root.innerHTML = `<style>
 .m2 .hint{position:absolute;z-index:2;right:20px;bottom:calc(80px + var(--sb));font:600 13px var(--head);text-shadow:0 1px 6px #000}
 @media(max-width:820px){.m2 .rail span{display:none}.m2 .rail{top:34%}.m2 h1{font-size:34px;max-width:12ch}.m2 .hint{display:none}
  .m2 .card{display:grid;grid-template-columns:38% 1fr;bottom:calc(74px + var(--sb))}.m2 .card .ph{aspect-ratio:auto;min-height:150px}.m2 .card .tx{padding:12px 14px}.m2 .card h2{font-size:19px}.m2 .card p{font-size:13px}}
+@media(min-width:821px) and (max-height:920px){.m2 h1{left:calc(clamp(12px,3vw,48px) + min(400px,100% - 24px) + 28px);top:calc(84px + var(--st));font-size:clamp(34px,7vh,64px);max-width:13ch}
+ .m2 .card .ph{aspect-ratio:16/10}}
 .m2 .film{padding:90px clamp(16px,5vw,72px);display:grid;grid-template-columns:1fr minmax(0,360px);gap:48px;align-items:center}
 .m2 .film h2{font-size:clamp(40px,7vw,96px);font-weight:900}.m2 .film p{max-width:46ch;margin:18px 0 26px;font-size:18px;opacity:.85}
 .m2 .film video{width:100%;border-radius:28px;aspect-ratio:9/16;object-fit:cover;box-shadow:0 40px 80px rgba(0,0,0,.45)}

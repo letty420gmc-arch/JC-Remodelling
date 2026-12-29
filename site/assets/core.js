@@ -188,8 +188,8 @@ const MOCKS = [];
 const app = () => document.getElementById('app');
 function gallery(ctx) {
   ctx.root.innerHTML = `<main class="gal"><div class="top"><img src="assets/img/logo-white.png" alt="${BIZ.name}"><button class="btn" data-book>Book a free estimate</button></div>
-  <h1>Ten ways to show off <em>your work</em></h1><p class="lead">Open each one on your phone, tablet and computer. Every mockup has the AI receptionist and the WhatsApp booking built in. All photos and video are from JC Remodeling jobs.</p>
-  <div class="grid">${MOCKS.map((m, i) => `<a class="gcard" href="#m${i + 1}" style="--bg:${m.color}"><img src="${img(m.cover)}" alt="" loading="lazy"><div><h2>${m.title}</h2><p>${m.blurb}</p></div></a>`).join('')}</div>
+  <h1>Twenty ways to show off <em>your work</em></h1><p class="lead">Open each one on your phone, tablet and computer. Every mockup has the AI receptionist and the WhatsApp booking built in. All photos and video are from JC Remodeling jobs.</p>
+  ${[['New: 3D builds that move as you scroll', 10, MOCKS.length], ['The first ten', 0, 10]].map(([name, a, b]) => `<h2 class="group">${name}</h2><div class="grid">${MOCKS.slice(a, b).map((m, i) => `<a class="gcard" href="#m${a + i + 1}" style="--bg:${m.color}"><img src="${img(m.cover)}" alt="" loading="lazy"><div><h2><b>${a + i + 1}.</b> ${m.title}</h2><p>${m.blurb}</p></div></a>`).join('')}</div>`).join('')}
   <p class="notes">These are design mockups. Before launch, please confirm the WhatsApp number (${BIZ.phone}), the business email, and any license or insurance wording.</p></main>`;
   gsap.from(ctx.$$('.gcard'), { opacity: 0, y: 60, rotateX: -12, duration: .8, stagger: .06, ease: 'power3.out' });
   if (matchMedia('(pointer:fine)').matches && !reduced) ctx.$$('.gcard').forEach(c => {

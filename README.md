@@ -34,3 +34,20 @@ Open `http://localhost:8080/`, or `/#m1` to `/#m10` for one mockup.
 - `tools/`: asset preparation, screenshots at three sizes, flow test
 - Libraries: GSAP, ScrollTrigger, Three.js, Lenis, bundled in `site/assets/vendor/vendor.js`
 - Photos and video are the company's own, re-saved without camera or location metadata
+
+## Mockups 11 to 20: 3D builds (added December 2026)
+
+Scroll-driven 3D scenes built on `site/assets/rig.js`. The 3D models are illustrations; the photos beside them are job photos.
+
+| # | Name | What builds |
+|---|---|---|
+| 11 | Tile by Tile | Shower, studs to glass |
+| 12 | Kitchen Drop-In | Cabinets, counters, backsplash |
+| 13 | Layer by Layer | A house comes apart and closes again |
+| 14 | Plank by Plank | A floor, board by board |
+| 15 | Raise the Fireplace | Stone feature wall with flame |
+| 16 | Knock It Through | A wall comes down |
+| 17 | Step Up | A staircase |
+| 18 | Paint Day | Paint rolls on in the color chosen |
+| 19 | Room to Room | One camera move across four rooms |
+| 20 | You Build It | The visitor builds a room addition and sends the design |

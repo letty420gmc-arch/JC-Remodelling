@@ -94,7 +94,7 @@ ${cfg.css || ''}
 <div class="track"><div class="view"><div class="sky" style="position:absolute;inset:0"></div><div class="gl" role="img" aria-label="${JC.esc(cfg.alt)}"></div>
  <nav class="top"><img src="assets/img/${cfg.darkLogo ? 'logo.png' : 'logo-white.png'}" alt="JC Remodeling"><button class="btn" data-book="${cfg.service}">${cfg.cta || 'Free estimate'}</button></nav>
  ${cfg.title ? `<h1 class="ttl">${cfg.title}</h1>` : ''}${cfg.over || ''}
- <article class="stage" aria-live="polite"><div class="shot">${S.map(([, n, , k], i) => `<img src="${JC.img(k)}" alt="Job photo: ${JC.esc(n)}" style="opacity:${i ? 0 : 1}">`).join('')}<span>Our job photo</span></div><h2></h2><p></p></article>
+ <article class="stage" aria-live="polite"><div class="shot">${S.map(([, n, , k], i) => `<img src="${JC.img(k)}" alt="Photo from JC Remodeling work" style="opacity:${i ? 0 : 1}">`).join('')}<span>From our work</span></div><h2></h2><p></p></article>
  ${manual ? '' : `<div class="rail">${S.map(([, n]) => `<button aria-label="${JC.esc(n)}"><span>${n}</span><i></i></button>`).join('')}</div>`}
  ${cfg.tools ? `<div class="tools">${cfg.tools}</div>` : ''}
 </div></div>

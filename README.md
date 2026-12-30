@@ -39,12 +39,11 @@ Jobs are listed in `site/assets/jobs.js`. The 20 design mockups are still at `si
 Videos for the porch, blue shower, marble bathroom, floors, dental office and house under renovation are the company's own Instagram videos with the sound removed. Kitchen, dark floors and master suite are photo films made from job photos.
 
 Before launch:
-- Confirm the WhatsApp number, the process steps and the answers under "Questions people ask".
+- Confirm the process steps and the answers under "Questions people ask".
 - The site uses `#` addresses. Give each page its own real address at hosting time so search engines can list them.
 - The AI receptionist answers from a script outside Claude. A live assistant needs a small server.
 
 ## Before launch
-- Confirm the WhatsApp number in `site/assets/core.js` (`BIZ.whatsapp`). It is set to the published business phone.
 - AI receptionist: inside a claude.ai artifact it asks Claude. Anywhere else it uses the scripted answers in `core.js`. A live site needs a small server endpoint that calls a model.
 - Booking sends a prefilled WhatsApp message. It does not check a calendar.
 - Confirm license, insurance and service area wording. None is claimed today.

@@ -52,7 +52,10 @@ function api(ctx, sc) {
 
 /* cfg: { css, over, stages:[[at,name,text,photo]], cams:[[p,[pos],[look]]], build(api), tools, after, contact, screens, shift, manual, onFrame, labels } */
 JC.build = (ctx, cfg) => {
-  const S = cfg.stages, manual = !!cfg.manual;
+  const manual = !!cfg.manual;
+  /* a website job page can show its own photos on the build */
+  const own = ctx.photos, words = ctx.words;
+  const S = cfg.stages.map((s, i) => [s[0], words?.[i]?.[0] || s[1], words?.[i]?.[1] || s[2], own ? own[Math.floor(i * own.length / cfg.stages.length)] : s[3]]);
   ctx.root.innerHTML = `<style>
 .rg .track{height:${manual ? 100 : cfg.screens || 620}svh;position:relative}
 .rg .view{position:sticky;top:0;height:100svh;min-height:520px;overflow:hidden}
@@ -94,7 +97,7 @@ ${cfg.css || ''}
 <div class="track"><div class="view"><div class="sky" style="position:absolute;inset:0"></div><div class="gl" role="img" aria-label="${JC.esc(cfg.alt)}"></div>
  <nav class="top"><img src="assets/img/${cfg.darkLogo ? 'logo.png' : 'logo-white.png'}" alt="JC Remodeling"><button class="btn" data-book="${cfg.service}">${cfg.cta || 'Free estimate'}</button></nav>
  ${cfg.title ? `<h1 class="ttl">${cfg.title}</h1>` : ''}${cfg.over || ''}
- <article class="stage" aria-live="polite"><div class="shot">${S.map(([, n, , k], i) => `<img src="${JC.img(k)}" alt="Photo from JC Remodeling work" style="opacity:${i ? 0 : 1}">`).join('')}<span>From our work</span></div><h2></h2><p></p></article>
+ <article class="stage" aria-live="polite"><div class="shot">${S.map(([, n, , k], i) => `<img src="${JC.img(k)}" alt="Photo from JC Remodeling work" style="opacity:${i ? 0 : 1}">`).join('')}<span>${own ? 'From this job' : 'From our work'}</span></div><h2></h2><p></p></article>
  ${manual ? '' : `<div class="rail">${S.map(([, n]) => `<button aria-label="${JC.esc(n)}"><span>${n}</span><i></i></button>`).join('')}</div>`}
  ${cfg.tools ? `<div class="tools">${cfg.tools}</div>` : ''}
 </div></div>

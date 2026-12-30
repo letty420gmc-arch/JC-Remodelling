@@ -40,6 +40,6 @@ const rig = JC.build(ctx, {
   contact: JC.contact({ bg:'#ffcb1f', accent:'#14110a', onAccent:'#ffcb1f', fg:'#14110a', title:'Which wall is in your way?' }),
 });
 ctx.$$('[data-jump]').forEach(b => ctx.on(b, 'click', () => {
-  const track = ctx.$('.track'), y = +b.dataset.jump ? track.offsetHeight - innerHeight : 0; ctx.lenis ? ctx.lenis.scrollTo(y, { duration:2.6 }) : scrollTo(0, y);
+  const track = ctx.$('.track'), y = track.getBoundingClientRect().top + scrollY + (+b.dataset.jump ? track.offsetHeight - innerHeight : 0); ctx.lenis ? ctx.lenis.scrollTo(y, { duration:2.6 }) : scrollTo(0, y);
 }));
 }});

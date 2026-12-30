@@ -220,5 +220,5 @@ document.addEventListener('click', e => {
   if (e.target.closest('[data-chat]')) return chat();
   const g = e.target.closest('[data-to]'); if (g) JC.ctx.to(g.dataset.to);
 });
-const JC = window.JC = { BIZ, PROJECTS, img, esc, h, book, chat, contact, mock: (n, def) => MOCKS[n - 1] = def, boot() { addEventListener('hashchange', route); route(); } };
+const JC = window.JC = { BIZ, PROJECTS, img, esc, h, book, chat, contact, makeCtx, closeSheets, ICON, mocks: MOCKS, mock: (n, def) => MOCKS[n - 1] = def, boot() { addEventListener('hashchange', route); route(); } };
 })();

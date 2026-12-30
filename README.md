@@ -22,6 +22,27 @@ Open `http://localhost:8080/`, or `/#m1` to `/#m10` for one mockup.
 | 9 | Loud & Proud | Big type and a sideways gallery |
 | 10 | Style Match | Swipe looks, send a style board |
 
+## The website (`site/index.html`)
+
+One multi-page site that puts the showcase landing page, the job pages and the booking tools together.
+
+| Address | Page |
+|---|---|
+| `#home` | Landing showcase, job videos, 3D build entry points, process, questions |
+| `#work` | All jobs, filter by service |
+| `#job-porch`, `#job-blue-shower`, ... | One page per job: video or photos, facts, scroll 3D build, quote button |
+| `#services`, `#process`, `#quote` | Services, how it works, estimate form that writes a WhatsApp message |
+| `#design`, `#design-shower` | Build a room addition or design a shower, then send it |
+
+Jobs are listed in `site/assets/jobs.js`. The 20 design mockups are still at `site/mockups.html`.
+
+Videos for the porch, blue shower, marble bathroom, floors, dental office and house under renovation are the company's own Instagram videos with the sound removed. Kitchen, dark floors and master suite are photo films made from job photos.
+
+Before launch:
+- Confirm the WhatsApp number, the process steps and the answers under "Questions people ask".
+- The site uses `#` addresses. Give each page its own real address at hosting time so search engines can list them.
+- The AI receptionist answers from a script outside Claude. A live assistant needs a small server.
+
 ## Before launch
 - Confirm the WhatsApp number in `site/assets/core.js` (`BIZ.whatsapp`). It is set to the published business phone.
 - AI receptionist: inside a claude.ai artifact it asks Claude. Anywhere else it uses the scripted answers in `core.js`. A live site needs a small server endpoint that calls a model.
